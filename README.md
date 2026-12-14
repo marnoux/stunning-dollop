@@ -1,1 +1,1 @@
-#I dont get paid enough for this shit.
+#Herp derp I left the debug in there and forgot to reset errors.
